@@ -132,3 +132,5 @@ LR 101 · LV · LGBl. 1921 Nr. 15 · <https://www.gesetze.li/konso/1921.015>
 | Schlussteil | [schluss.md](schluss.md) | 2 | 2019-03-01 |
 | Titel der Übergangsbestimmungen | [uebergang/00-kopf.md](uebergang/00-kopf.md) | 3 | 2026-01-01 |
 | Übergangsbestimmungen LGBl. 2025 Nr. 15 | [uebergang/2025-015.md](uebergang/2025-015.md) | 1 | 2026-01-01 |
+
+LGBl-Änderungsnachweise (Fussnoten der Konsolidierung, Fassung 01.01.2026): [notes.json](notes.json).

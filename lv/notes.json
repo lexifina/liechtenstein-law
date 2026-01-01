@@ -1,0 +1,645 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "Art. 1",
+      "note": "[1] Art. 1 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 3",
+      "note": "[2] Art. 3 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 4",
+      "note": "[3] Art. 4 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 4",
+      "note": "[4] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 5",
+      "note": "[5] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 7 Abs. 2",
+      "note": "[6] Art. 7 Abs. 2 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 7",
+      "note": "[7] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 10",
+      "note": "[8] Art. 10 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 11",
+      "note": "[9] Art. 11 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 13",
+      "note": "[10] Art. 13 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 13bis",
+      "note": "[11] Art. 13bis abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 13ter",
+      "note": "[12] Art. 13ter eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 16 Abs. 6",
+      "note": "[13] Art. 16 Abs. 6 aufgehoben durch LGBl. 1972 Nr. 8.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 16 Abs. 7",
+      "note": "[14] Art. 16 Abs. 7 aufgehoben durch LGBl. 1972 Nr. 8.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 17 Abs. 1",
+      "note": "[15] Art. 17 Abs. 1 abgeändert durch LGBl. 1972 Nr. 8.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 16",
+      "note": "[16] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 27bis",
+      "note": "[17] Überschrift vor Art. 27bis eingefügt durch LGBl. 2005 Nr. 267.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 27bis",
+      "note": "[18] Art. 27bis eingefügt durch LGBl. 2005 Nr. 267.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 27ter",
+      "note": "[19] Art. 27ter eingefügt durch LGBl. 2005 Nr. 267.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 20",
+      "note": "[20] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 28 Abs. 2",
+      "note": "[21] Art. 28 Abs. 2 abgeändert durch LGBl. 2008 Nr. 310.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 22",
+      "note": "[22] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 23",
+      "note": "[23] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 29 Abs. 2",
+      "note": "[24] Art. 29 Abs. 2 abgeändert durch LGBl. 2000 Nr. 55.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 25",
+      "note": "[25] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 31 Abs. 2",
+      "note": "[26] Art. 31 Abs. 2 abgeändert durch LGBl. 1992 Nr. 81.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 31 Abs. 3",
+      "note": "[27] Art. 31 Abs. 3 abgeändert durch LGBl. 1992 Nr. 81.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 28",
+      "note": "[28] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 29",
+      "note": "[29] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 46 Abs. 1",
+      "note": "[30] Art. 46 Abs. 1 abgeändert durch LGBl. 1988 Nr. 11.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 46 Abs. 2",
+      "note": "[31] Art. 46 Abs. 2 abgeändert durch LGBl. 1994 Nr. 46 und berichtigt durch LGBl. 1994 Nr. 56.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 46 Abs. 3",
+      "note": "[32] Art. 46 Abs. 3 eingefügt durch LGBl. 1973 Nr. 49.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 46 Abs. 4",
+      "note": "[33] Art. 46 Abs. 4 abgeändert durch LGBl. 1997 Nr. 46.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 46 Abs. 5",
+      "note": "[34] Art. 46 Abs. 5 eingefügt durch LGBl. 1997 Nr. 46.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 47 Abs. 1",
+      "note": "[35] Art. 47 Abs. 1 abgeändert durch LGBl. 1958 Nr. 1.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 47 Abs. 2",
+      "note": "[36] Art. 47 Abs. 2 aufgehoben durch LGBl. 1997 Nr. 46.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 48 Abs. 2",
+      "note": "[37] Art. 48 Abs. 2 abgeändert durch LGBl. 1947 Nr. 55 und LGBl. 1984 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 48 Abs. 3",
+      "note": "[38] Art. 48 Abs. 3 abgeändert durch LGBl. 1947 Nr. 55 und LGBl. 1984 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 49 Abs. 4",
+      "note": "[39] Art. 49 Abs. 4 eingefügt durch LGBl. 1939 Nr. 3.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 51",
+      "note": "[40] Art. 51 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 52 Abs. 2",
+      "note": "[41] Art. 52 Abs. 2 aufgehoben durch LGBl. 1989 Nr. 71.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 53",
+      "note": "[42] Art. 53 abgeändert durch LGBl. 1939 Nr. 3.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 59",
+      "note": "[43] Art. 59 abgeändert durch LGBl. 1958 Nr. 1.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 61",
+      "note": "[44] Art. 61 abgeändert durch LGBl. 1982 Nr. 13.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 62 Bst. d",
+      "note": "[45] Art. 62 Bst. d abgeändert durch LGBl. 2010 Nr. 372.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 62 Bst. f",
+      "note": "[46] Art. 62 Bst. f abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 62 Bst. g",
+      "note": "[47] Art. 62 Bst. g abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 62 Bst. h",
+      "note": "[48] Art. 62 Bst. h eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 63 Abs. 1",
+      "note": "[49] Art. 63 Abs. 1 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 63 Abs. 2",
+      "note": "[50] Art. 63 Abs. 2 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 63 Abs. 3",
+      "note": "[51] Art. 63 Abs. 3 aufgehoben durch LGBl. 1989 Nr. 64.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 63bis",
+      "note": "[52] Art. 63bis eingefügt durch LGBl. 1989 Nr. 64.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 63ter",
+      "note": "[53] Art. 63ter abgeändert durch LGBl. 2010 Nr. 372.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 64 Abs. 2",
+      "note": "[54] Art. 64 Abs. 2 abgeändert durch LGBl. 1947 Nr. 55 und LGBl. 1984 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 64 Abs. 4",
+      "note": "[55] Art. 64 Abs. 4 abgeändert durch LGBl. 1947 Nr. 55 und LGBl. 1984 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 65 Abs. 1 Satz 3",
+      "note": "[56] Art. 65 Abs. 1 Satz 3 eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 65 Abs. 2",
+      "note": "[57] Art. 65 Abs. 2 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 66 Abs. 1",
+      "note": "[58] Art. 66 Abs. 1 abgeändert durch LGBl. 2010 Nr. 372.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 66 Abs. 2",
+      "note": "[59] Art. 66 Abs. 2 abgeändert durch LGBl. 1947 Nr. 55 und LGBl. 1984 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 66 Abs. 5",
+      "note": "[60] Art. 66 Abs. 5 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 66bis",
+      "note": "[61] Art. 66bis eingefügt durch LGBl. 1992 Nr. 27.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 67 Abs. 2",
+      "note": "[62] Art. 67 Abs. 2 abgeändert durch LGBl. 1996 Nr. 121.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 67 Abs. 3",
+      "note": "[63] Art. 67 Abs. 3 aufgehoben durch LGBl. 2020 Nr. 357.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 70",
+      "note": "[64] Art. 70 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 74 Bst. e",
+      "note": "[65] Art. 74 Bst. e abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 78",
+      "note": "[66] Überschrift vor Art. 78 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 78 Abs. 1",
+      "note": "[67] Art. 78 Abs. 1 abgeändert durch LGBl. 1972 Nr. 8.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 78 Abs. 2",
+      "note": "[68] Art. 78 Abs. 2 abgeändert durch LGBl. 1964 Nr. 10.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 78 Abs. 3",
+      "note": "[69] Art. 78 Abs. 3 abgeändert durch LGBl. 1964 Nr. 10.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 78 Abs. 4",
+      "note": "[70] Art. 78 Abs. 4 abgeändert durch LGBl. 1964 Nr. 10.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 1",
+      "note": "[71] Art. 79 Abs. 1 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 2",
+      "note": "[72] Art. 79 Abs. 2 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 3",
+      "note": "[73] Art. 79 Abs. 3 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 4",
+      "note": "[74] Art. 79 Abs. 4 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 5",
+      "note": "[75] Art. 79 Abs. 5 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 79 Abs. 6",
+      "note": "[76] Art. 79 Abs. 6 abgeändert durch LGBl. 1965 Nr. 22 und LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 80",
+      "note": "[77] Art. 80 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 81",
+      "note": "[78] Art. 81 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 83",
+      "note": "[79] Art. 83 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 84",
+      "note": "[80] Art. 84 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 85",
+      "note": "[81] Art. 85 abgeändert durch LGBl. 1972 Nr. 8.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 88",
+      "note": "[82] Art. 88 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 90 Abs. 1",
+      "note": "[83] Art. 90 Abs. 1 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 90 Abs. 2",
+      "note": "[84] Art. 90 Abs. 2 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 90 Abs. 3",
+      "note": "[85] Art. 90 Abs. 3 abgeändert durch LGBl. 1965 Nr. 22 und LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 91",
+      "note": "[86] Art. 91 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 92",
+      "note": "[87] Art. 92 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 93 Bst. a",
+      "note": "[88] Art. 93 Bst. a abgeändert durch LGBl. 2011 Nr. 50.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 93 Bst. e",
+      "note": "[89] Art. 93 Bst. e abgeändert durch LGBl. 2007 Nr. 346.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 93 Bst. i",
+      "note": "[90] Art. 93 Bst. i eingefügt durch LGBl. 2010 Nr. 372.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 94",
+      "note": "[91] Art. 94 abgeändert durch LGBl. 1965 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 95",
+      "note": "[92] Überschrift vor Art. 95 eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 95",
+      "note": "[93] Überschrift vor Art. 95 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 95",
+      "note": "[94] Art. 95 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 95 Abs. 3",
+      "note": "[95] Art. 95 Abs. 3 abgeändert durch LGBl. 2025 Nr. 15.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 96",
+      "note": "[96] Art. 96 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 97",
+      "note": "[97] Überschrift vor Art. 97 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 97",
+      "note": "[98] Art. 97 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 98",
+      "note": "[99] Art. 98 abgeändert durch LGBl. 2008 Nr. 145.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 99",
+      "note": "[100] Art. 99 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 100 Abs. 1",
+      "note": "[101] Art. 100 Abs. 1 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 100 Abs. 2",
+      "note": "[102] Art. 100 Abs. 2 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 100 Abs. 3",
+      "note": "[103] Art. 100 Abs. 3 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 100 Abs. 4",
+      "note": "[104] Art. 100 Abs. 4 abgeändert durch LGBl. 2011 Nr. 594.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 101",
+      "note": "[105] Art. 101 abgeändert durch LGBl. 2007 Nr. 346.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 101 Abs. 4",
+      "note": "[106] Art. 101 Abs. 4 abgeändert durch LGBl. 2025 Nr. 15.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 102",
+      "note": "[107] Überschrift vor Art. 102 abgeändert durch LGBl. 2025 Nr. 15.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 102",
+      "note": "[108] Art. 102 abgeändert durch LGBl. 2025 Nr. 15.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 103",
+      "note": "[109] Art. 103 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 104",
+      "note": "[110] Überschrift vor Art. 104 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 104 Abs. 2",
+      "note": "[111] Art. 104 Abs. 2 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 105",
+      "note": "[112] Art. 105 abgeändert durch LGBl. 2025 Nr. 15.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 106",
+      "note": "[113] Überschrift vor Art. 106 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 106",
+      "note": "[114] Art. 106 abgeändert durch LGBl. 2008 Nr. 145.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 107",
+      "note": "[115] Art. 107 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 108",
+      "note": "[116] Art. 108 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 109 (109bis)",
+      "note": "[117] Art. 109 (109bis) eingefügt durch LGBl. 1964 Nr. 10 und abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 110",
+      "note": "[118] Überschrift vor Art. 110 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 119",
+      "note": "[119] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 111 (110bis)",
+      "note": "[120] Art. 111 (110bis) abgeändert durch LGBl. 2000 Nr. 55 und LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 121",
+      "note": "[121] Authentische Interpretation des Begriffs \"Landesangehörige\" durch LGBl. 1971 Nr. 22.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 112",
+      "note": "[122] Überschrift vor Art. 112 eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 112",
+      "note": "[123] Art. 112 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 113",
+      "note": "[124] Art. 113 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Überschrift vor Art. 114",
+      "note": "[125] Überschrift vor Art. 114 eingefügt durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 114",
+      "note": "[126] Art. 114 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "[127] Art. 115 abgeändert durch LGBl. 2003 Nr. 186.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    },
+    {
+      "provision": "Fussnote 128",
+      "note": "[128] Inkrafttreten: 1. Januar 2026.",
+      "source": "https://www.gesetze.li/konso/html/1921015000?version=45"
+    }
+  ]
+}
