@@ -339,7 +339,7 @@ The checker requires every HTML and image SHA-256 to match, all source dates and
 image to have the same ordered inline reference and committed bytes. A second clean append must produce the identical
 head.
 
-This breadth append and its image-completeness repair were built by an OpenAI GPT-6 worker in Codex. The model wrote
+This breadth append and its image-completeness repair were built by an AI model. The model wrote
 and ran collection/build/check tooling and documentation. It did not write, edit or OCR legal text or official
 images; all law text and asset bytes come from Lilex, and no model is called by the deterministic build.
 """

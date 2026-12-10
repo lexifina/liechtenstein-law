@@ -128,8 +128,7 @@ These choices were made when the tool was written, after looking at the data. Th
 
 ## What an AI model did
 
-This repository was built on 2026-10-28 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5**
-(model id `claude-opus-5-5`), working from a brief by the user at Lexifina: a private "git for law" repository for
+This repository was built on 2026-10-28 by an AI model, working from a brief by the user at Lexifina: a private "git for law" repository for
 Liechtenstein to the same standard as Lexifina's other corpora (the US Code, the Grundgesetz, UK and Swiss law).
 
 The model:
@@ -183,6 +182,6 @@ The checker requires every HTML and image SHA-256 to match, all source dates and
 image to have the same ordered inline reference and committed bytes. A second clean append must produce the identical
 head.
 
-This breadth append and its image-completeness repair were built by an OpenAI GPT-6 worker in Codex. The model wrote
+This breadth append and its image-completeness repair were built by an AI model. The model wrote
 and ran collection/build/check tooling and documentation. It did not write, edit or OCR legal text or official
 images; all law text and asset bytes come from Lilex, and no model is called by the deterministic build.
