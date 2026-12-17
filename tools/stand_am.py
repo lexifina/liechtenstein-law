@@ -21,6 +21,28 @@ def git(*args: str) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
 
 
+FULL_HISTORY = {'lv': '101', 'vrg': '161', 'stghg': '173.10'}
+
+
+def folder(slug: str) -> str:
+    """An act's folder: landesrecht/<first digit>/<slug> for LR 1 to 9, internationales-recht/0.<first digit>/<slug>
+    for LR 0, and internationales-recht/0.110/<LR 0.110.xxx>/<slug> for the EEA Agreement and the Joint Committee
+    decisions published under it. The LR number is in the folder name (lr-822-10-1967006000 is LR 822.10); lv, vrg and
+    stghg are LR 101, 161 and 173.10. Until 2026-12-17 every act folder was at the top of the repository."""
+    if slug in FULL_HISTORY:
+        lr = FULL_HISTORY[slug]
+    else:
+        parts = slug.split('-')
+        if parts[0] != 'lr' or len(parts) < 3:
+            return slug
+        lr = '.'.join(parts[1:-1])
+    if lr.split('.')[:2] == ['0', '110']:
+        return f"internationales-recht/0.110/{'.'.join(lr.split('.')[:3])}/{slug}"
+    if lr.startswith('0.'):
+        return f'internationales-recht/{lr[:3]}/{slug}'
+    return f'landesrecht/{lr[:1]}/{slug}'
+
+
 def order(path: str) -> tuple:
     """The order of the act's files: ingress, articles by number, closing part, the excerpts of amending laws."""
     name = path.split('/', 1)[1]
@@ -43,9 +65,14 @@ def file_for(key: str) -> str:
     return key if key.endswith('.md') else f'{key}.md'
 
 
+def folder_at(commit: str, act: str) -> str:
+    """The act's folder in a given commit: its folder now, or the top-level one before the move."""
+    return folder(act) if git('ls-tree', '--name-only', commit, folder(act)).strip() else act
+
+
 def commit_on(day: str, act: str) -> str:
     branch = 'kuenftig' if day > dt.date.today().isoformat() and git('branch', '--list', 'kuenftig').strip() else 'main'
-    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act)
+    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', folder(act), act)
     for line in out.splitlines():
         h, _, d = line.partition('\t')
         if d.strip() and d.strip() <= day:
@@ -62,16 +89,17 @@ def main():
     commit = commit_on(day, act)
     if not commit:
         sys.exit(f'{act} is not in the record on {day}.')
+    where = folder_at(commit, act)
     if len(sys.argv) > 3:
         name = file_for(sys.argv[3])
         try:
-            sys.stdout.write(git('show', f'{commit}:{act}/{name}'))
+            sys.stdout.write(git('show', f'{commit}:{where}/{name}'))
         except subprocess.CalledProcessError:
-            sys.exit(f'{act}/{name} was not in the text on {day}.')
+            sys.exit(f'{where}/{name} was not in the text on {day}.')
         return
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
+    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{where}/').split('\n')
              if f.endswith('.md') and not f.endswith('/README.md')]
-    for f in sorted(files, key=order):
+    for f in sorted(files, key=lambda f: order(f'{act}/{f[len(where) + 1:]}')):
         sys.stdout.write(git('show', f'{commit}:{f}') + '\n')
 
 

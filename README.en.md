@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** all 3,689 acts that Lilex lists as in force on 4 November 2026. The Constitution (41 versions since 1921), the People's Rights Act (Volksrechtegesetz, VRG, 19 versions) and the Constitutional Court Act (Staatsgerichtshofgesetz, StGHG, 9 versions) have every version Lilex publishes; the other 3,686 have their current text: 1,236 of national law and 2,450 treaties and other international texts (LR 0), 1,368 of them notices of EEA Joint Committee decisions. [`data/current-acts.json`](data/current-acts.json) lists those 3,686 acts with their LR number, title and source; [`erlasse.csv`](erlasse.csv) lists the amending laws of the three histories with their dates.
 
-Each act is a folder: `lv/` is the Constitution (Verfassung, LR 101), with `vrg/` and `stghg/`; the others are named by LR number and Lilex id (`lr-822-10-1967006000/` is the Arbeitsgesetz, LR 822.10, LGBl. 1967 Nr. 6). Each article is one file (`lv/art-046.md` is Art. 46 of the Constitution, on the Landtag), each paragraph one line; 1,221 acts that cannot safely be split are one `text.md`.
+Each act is a folder, in `landesrecht/` (LR 1 to 9) or `internationales-recht/` (LR 0) under the first group of its LR number: `landesrecht/1/lv/` is the Constitution (Verfassung, LR 101), with `landesrecht/1/vrg/` and `landesrecht/1/stghg/`; the others are named by LR number and Lilex id (`landesrecht/8/lr-822-10-1967006000/` is the Arbeitsgesetz, LR 822.10, LGBl. 1967 Nr. 6), and the EEA Agreement and the EEA Joint Committee's decisions (LR 0.110) are in `internationales-recht/0.110/`. Each article is one file (`landesrecht/1/lv/art-046.md` is Art. 46 of the Constitution, on the Landtag), each paragraph one line; 1,221 acts that cannot safely be split are one `text.md`.
 
 The text is in German, the only official language of Liechtenstein, as Lilex publishes it. An English translation is not part of this record.
 
@@ -21,8 +21,8 @@ The text is in German, the only official language of Liechtenstein, as Lilex pub
 
 | Question | Command |
 | --- | --- |
-| Every change to Art. 46 of the Constitution | `git log -p --word-diff -- lv/art-046.md` |
-| Which law wrote each line of Art. 46? | `git blame lv/art-046.md` |
+| Every change to Art. 46 of the Constitution | `git log -p --word-diff -- landesrecht/1/lv/art-046.md` |
+| Which law wrote each line of Art. 46? | `git blame landesrecht/1/lv/art-046.md` |
 | Every version of the Constitution, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lv` |
 | Art. 46 as in force on 1 January 1980 | `python tools/stand_am.py 1980-01-01 lv 46` |
 

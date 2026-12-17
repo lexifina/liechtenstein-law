@@ -124,7 +124,7 @@ It ran with {pyv}, lxml {lxmlv} and {gitv} on Windows 11. No network service oth
 
 Everything below is done by `tools/build.py`, deterministically.
 
-- **Text.** Each act is a folder (`lv/`, `vrg/`, `stghg/`). Each article is one file, `art-001.md`, `art-013bis.md`
+- **Text.** Each act is a folder (`lv/`, `vrg/`, `stghg/`; since 2026-12-17 in `landesrecht/1/`). Each article is one file, `art-001.md`, `art-013bis.md`
   (a range of repealed articles printed as one, "Art. 8c bis 8e", is one file `art-008c-bis-8e.md`). The headings of
   the parts that begin with an article are `##` lines at the top of its file; the article number and its subject
   heading are the `#` line; each paragraph (Absatz) and each list item is one line. `ingress.md` holds the title and

@@ -19,7 +19,7 @@
   "in_force_trailer": "In-force",
   "record_to": "2026-11-04",
   "citation": {
-    "file": "([a-z]+)/art-0*([0-9]+[a-z]*)\\.md",
+    "file": "(?:landesrecht/1/)?([a-z]+)/art-0*([0-9]+[a-z]*)\\.md",
     "cites": "(Art\\.|Artikel) ?{n}([^0-9a-z]|$)"
   },
   "label": "Liechtenstein",

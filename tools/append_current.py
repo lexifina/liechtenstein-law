@@ -126,6 +126,28 @@ def act_readme(record: dict) -> str:
     )
 
 
+FULL_HISTORY = {'lv': '101', 'vrg': '161', 'stghg': '173.10'}
+
+
+def folder(slug: str) -> str:
+    """An act's folder: landesrecht/<first digit>/<slug> for LR 1 to 9, internationales-recht/0.<first digit>/<slug>
+    for LR 0, and internationales-recht/0.110/<LR 0.110.xxx>/<slug> for the EEA Agreement and the Joint Committee
+    decisions published under it. The LR number is in the folder name (lr-822-10-1967006000 is LR 822.10); lv, vrg and
+    stghg are LR 101, 161 and 173.10. Until 2026-12-17 every act folder was at the top of the repository."""
+    if slug in FULL_HISTORY:
+        lr = FULL_HISTORY[slug]
+    else:
+        parts = slug.split('-')
+        if parts[0] != 'lr' or len(parts) < 3:
+            return slug
+        lr = '.'.join(parts[1:-1])
+    if lr.split('.')[:2] == ['0', '110']:
+        return f"internationales-recht/0.110/{'.'.join(lr.split('.')[:3])}/{slug}"
+    if lr.startswith('0.'):
+        return f'internationales-recht/{lr[:3]}/{slug}'
+    return f'landesrecht/{lr[:1]}/{slug}'
+
+
 def message(record: dict) -> str:
     act = record["act"]
     details = record["source_law_details"]
@@ -140,7 +162,7 @@ def message(record: dict) -> str:
         f"In-force: {record['in_force']}\n"
         "Kind: start\n"
         "First-law: none\n"
-        f"Act-path: {act['slug']}\n"
+        f"Act-path: {folder(act['slug'])}\n"
         f"Version-laws: {', '.join(record['source_laws'])}\n"
         f"Source: {act['source_url']}\n"
         f"Consolidated: {act['source_url']}\n"
@@ -185,7 +207,8 @@ def fast_import_records(repo: Path, records: list[dict], base: str, part_path: P
         if cache:
             candidates.append(cache / hashlib.sha256(asset["source_url"].encode()).hexdigest())
         if input_repo:
-            candidates.append(input_repo / record["act"]["slug"] / asset["path"])
+            candidates.append(input_repo / folder(record["act"]["slug"]) / asset["path"])
+            candidates.append(input_repo / record["act"]["slug"] / asset["path"])  # before 2026-12-17
         for candidate in candidates:
             if candidate.exists():
                 raw = candidate.read_bytes()
@@ -208,13 +231,13 @@ def fast_import_records(repo: Path, records: list[dict], base: str, part_path: P
             all_files = dict(record["files"])
             all_files["README.md"] = act_readme(record)
             for name, content in all_files.items():
-                path = f"{act['slug']}/{name}"
+                path = f"{folder(act['slug'])}/{name}"
                 if not re.fullmatch(r"[A-Za-z0-9_./-]+", path):
                     raise ValueError(f"fast-import path requires quoting: {path}")
                 write(f"M 100644 inline {path}\n")
                 data(content)
             for asset in record.get("assets", []):
-                path = f"{act['slug']}/{asset['path']}"
+                path = f"{folder(act['slug'])}/{asset['path']}"
                 write(f"M 100644 inline {path}\n")
                 data_bytes(asset_bytes(record, asset))
         write("done\n")
@@ -373,7 +396,7 @@ def main() -> None:
     slugs = [record["act"]["slug"] for record in records]
     if len(slugs) != len(set(slugs)):
         raise ValueError("duplicate act paths")
-    if any((repo / slug).exists() for slug in slugs):
+    if any((repo / slug).exists() or (repo / folder(slug)).exists() for slug in slugs):
         raise ValueError("an appended act path already exists")
 
     for record in records:

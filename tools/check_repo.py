@@ -89,9 +89,35 @@ def run(repo: str, *args: str) -> subprocess.CompletedProcess:
     return subprocess.run([sys.executable, 'tools/stand_am.py', *args], cwd=repo, capture_output=True, text=True, encoding='utf-8')
 
 
+FULL_HISTORY = {'lv': '101', 'vrg': '161', 'stghg': '173.10'}
+
+
+def folder(slug: str) -> str:
+    """An act's folder: landesrecht/<first digit>/<slug> for LR 1 to 9, internationales-recht/0.<first digit>/<slug>
+    for LR 0, and internationales-recht/0.110/<LR 0.110.xxx>/<slug> for the EEA Agreement and the Joint Committee
+    decisions published under it. The LR number is in the folder name (lr-822-10-1967006000 is LR 822.10); lv, vrg and
+    stghg are LR 101, 161 and 173.10. Until 2026-12-17 every act folder was at the top of the repository."""
+    if slug in FULL_HISTORY:
+        lr = FULL_HISTORY[slug]
+    else:
+        parts = slug.split('-')
+        if parts[0] != 'lr' or len(parts) < 3:
+            return slug
+        lr = '.'.join(parts[1:-1])
+    if lr.split('.')[:2] == ['0', '110']:
+        return f"internationales-recht/0.110/{'.'.join(lr.split('.')[:3])}/{slug}"
+    if lr.startswith('0.'):
+        return f'internationales-recht/{lr[:3]}/{slug}'
+    return f'landesrecht/{lr[:1]}/{slug}'
+
+
 def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
     """The act's files at a commit, read with one ls-tree and one cat-file --batch (not one git show per file)."""
-    out = subprocess.run(['git', 'ls-tree', '-r', commit, f'{slug}/'], cwd=repo, capture_output=True,
+    where = folder(slug)
+    if not subprocess.run(['git', 'ls-tree', '--name-only', commit, where], cwd=repo, capture_output=True,
+                          text=True, encoding='utf-8').stdout.strip():
+        where = slug  # before 2026-12-17 the act's folder was at the top level
+    out = subprocess.run(['git', 'ls-tree', '-r', commit, f'{where}/'], cwd=repo, capture_output=True,
                          text=True, encoding='utf-8').stdout.split('\n')
     blobs = []
     for line in out:
@@ -99,7 +125,7 @@ def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
             continue
         info, f = line.split('\t', 1)
         if f.endswith('.md') and not f.endswith('/README.md'):
-            blobs.append((f[len(slug) + 1:], info.split()[2]))
+            blobs.append((f[len(where) + 1:], info.split()[2]))
     if not blobs:
         return {}
     data = subprocess.run(['git', 'cat-file', '--batch'], cwd=repo, input=''.join(f'{sha}\n' for _, sha in blobs).encode(),

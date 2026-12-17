@@ -60,7 +60,7 @@ It ran with Python 3.12.10, lxml 6.1.3 and git version 2.46.0.windows.1 on Windo
 
 Everything below is done by `tools/build.py`, deterministically.
 
-- **Text.** Each act is a folder (`lv/`, `vrg/`, `stghg/`). Each article is one file, `art-001.md`, `art-013bis.md`
+- **Text.** Each act is a folder (`lv/`, `vrg/`, `stghg/`; since 2026-12-17 in `landesrecht/1/`). Each article is one file, `art-001.md`, `art-013bis.md`
   (a range of repealed articles printed as one, "Art. 8c bis 8e", is one file `art-008c-bis-8e.md`). The headings of
   the parts that begin with an article are `##` lines at the top of its file; the article number and its subject
   heading are the `#` line; each paragraph (Absatz) and each list item is one line. `ingress.md` holds the title and
@@ -163,7 +163,7 @@ SHA-256, version and gazette dates, ordered text files, and the URL, SHA-256, si
 official embedded image. The original image bytes are also present as `assets/<sha256>.<ext>` in each affected act,
 and `.gitattributes` declares those files binary.
 
-To reproduce the append, first make a separate clone fixed at the base above. From this final repository clone run:
+To reproduce the append, first make a separate clone fixed at the base above. From this final repository clone run (with `tools/` as at commit `ee08675`: the tools since the layout move of 2026-12-17 write the act folders under `landesrecht/` and `internationales-recht/`, see STRUCTURE.md):
 
 ```sh
 python -X utf8 tools/append_breadth.py --part data/breadth-input.json --repo ../rebuilt --expected-base 0d8b3532ca60ea3a9e231e75e7fbeae0c8d0f3e7

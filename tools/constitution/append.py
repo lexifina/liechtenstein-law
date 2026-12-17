@@ -29,9 +29,9 @@ def main():
         if prov == txt or txt.startswith(('Authentische', 'Inkrafttreten')):
             prov = 'Fussnote %s' % m.group(1)
         notes.append({'provision': prov, 'note': '[%s] %s' % (m.group(1), txt), 'source': URL})
-    with open(os.path.join(ROOT, 'lv', 'notes.json'), 'w', encoding='utf-8', newline='\n') as f:
+    with open(os.path.join(ROOT, 'landesrecht', '1', 'lv', 'notes.json'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(json.dumps({'status': [], 'notes': notes}, ensure_ascii=False, indent=2) + '\n')
-    r = os.path.join(ROOT, 'lv', 'README.md')
+    r = os.path.join(ROOT, 'landesrecht', '1', 'lv', 'README.md')
     s = open(r, encoding='utf-8').read()
     if LINE not in s:
         with open(r, 'w', encoding='utf-8', newline='\n') as f:
@@ -45,7 +45,7 @@ def main():
         msg = ('LV: LGBl-Änderungsnachweise (notes.json)\n\nDie %d Fussnoten der amtlichen Konsolidierung (Fassung '
                '01.01.2026) als Notizen je Bestimmung.\n\nIn-force: 2026-01-01\nSource: %s\nKind: documentation\n' % (len(notes), URL))
         git = ['git', '-C', ROOT, '-c', 'user.name=Lexifina', '-c', 'user.email=liechtenstein-law@lexifina.com']
-        subprocess.run(git + ['add', '--sparse', 'lv/notes.json', 'lv/README.md', 'tools/constitution/append.py'], check=True)
+        subprocess.run(git + ['add', '--sparse', 'landesrecht/1/lv/notes.json', 'landesrecht/1/lv/README.md', 'tools/constitution/append.py'], check=True)
         subprocess.run(git + ['commit', '-q', '-m', msg], check=True, env=env)
 
 

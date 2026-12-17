@@ -22,6 +22,28 @@ sys.path.insert(0, str(SOURCE))
 import check_repo  # noqa: E402
 
 
+FULL_HISTORY = {'lv': '101', 'vrg': '161', 'stghg': '173.10'}
+
+
+def folder(slug: str) -> str:
+    """An act's folder: landesrecht/<first digit>/<slug> for LR 1 to 9, internationales-recht/0.<first digit>/<slug>
+    for LR 0, and internationales-recht/0.110/<LR 0.110.xxx>/<slug> for the EEA Agreement and the Joint Committee
+    decisions published under it. The LR number is in the folder name (lr-822-10-1967006000 is LR 822.10); lv, vrg and
+    stghg are LR 101, 161 and 173.10. Until 2026-12-17 every act folder was at the top of the repository."""
+    if slug in FULL_HISTORY:
+        lr = FULL_HISTORY[slug]
+    else:
+        parts = slug.split('-')
+        if parts[0] != 'lr' or len(parts) < 3:
+            return slug
+        lr = '.'.join(parts[1:-1])
+    if lr.split('.')[:2] == ['0', '110']:
+        return f"internationales-recht/0.110/{'.'.join(lr.split('.')[:3])}/{slug}"
+    if lr.startswith('0.'):
+        return f'internationales-recht/{lr[:3]}/{slug}'
+    return f'landesrecht/{lr[:1]}/{slug}'
+
+
 def git(repo: Path, *args: str) -> str:
     proc = subprocess.run(["git", *args], cwd=repo, text=True, encoding="utf-8", capture_output=True)
     if proc.returncode:
@@ -78,7 +100,8 @@ def main() -> None:
     if commits != len(records) + 1:
         errors.append(f"commit count {commits}, expected {len(records) + 1}")
     changed = set(git(repo, "diff", "--name-only", f"{args.base}..HEAD").splitlines())
-    protected = [path for path in changed if path.split("/", 1)[0] in {"lv", "vrg", "stghg"}]
+    protected = [path for path in changed if path.split("/", 1)[0] in {"lv", "vrg", "stghg"}
+                 or any(path.startswith(folder(s) + "/") for s in ("lv", "vrg", "stghg"))]
     if protected:
         errors.append(f"previously published act files changed: {protected[:5]}")
     commit_messages: dict[str, list[tuple[str, str]]] = {}
@@ -99,6 +122,7 @@ def main() -> None:
     for record in records:
         act = record["act"]
         slug = act["slug"]
+        where = folder(slug) if (repo / folder(slug)).exists() else slug  # top level before 2026-12-17
         cache_path = args.cache / hashlib.sha256(record["source_url"].encode()).hexdigest()
         if not cache_path.exists():
             errors.append(f"{act['id']}: official source body missing from independent cache")
@@ -112,7 +136,7 @@ def main() -> None:
         expected_paths = set()
         for name in record["file_order"]:
             expected = record["files"][name]
-            path = repo / slug / name
+            path = repo / where / name
             expected_paths.add(Path(name).as_posix())
             if not path.exists():
                 errors.append(f"{act['id']}: missing {name}")
@@ -159,7 +183,7 @@ def main() -> None:
                 errors.append(f"{act['id']}: image-bearing act is not placement-preserving single-file text")
         for asset in assets:
             asset_cache = args.cache / hashlib.sha256(asset["source_url"].encode()).hexdigest()
-            asset_path = repo / slug / asset["path"]
+            asset_path = repo / where / asset["path"]
             if not asset_cache.exists() or not asset_path.exists():
                 errors.append(f"{act['id']}: missing official image cache or repository asset {asset['path']}")
                 continue
@@ -172,21 +196,21 @@ def main() -> None:
                 checked_images += 1
 
         actual_files = {
-            path.relative_to(repo / slug).as_posix()
-            for path in (repo / slug).rglob("*") if path.is_file() and path.name != "README.md"
+            path.relative_to(repo / where).as_posix()
+            for path in (repo / where).rglob("*") if path.is_file() and path.name != "README.md"
         }
         expected_paths.update(asset_paths)
         if actual_files != expected_paths:
             errors.append(f"{act['id']}: repository file set differs from staged record")
 
-        act_commits = commit_messages.get(slug, [])
+        act_commits = commit_messages.get(where, [])
         if len(act_commits) != 1:
             errors.append(f"{act['id']}: expected one act commit, found {len(act_commits)}")
             continue
         body = act_commits[0][1]
         required = [
             f"In-force: {record['in_force']}", "Kind: start", "First-law: none",
-            f"Act-path: {slug}", f"Version-laws: {', '.join(record['source_laws'])}",
+            f"Act-path: {where}", f"Version-laws: {', '.join(record['source_laws'])}",
             f"Current-text: {record['source_url']}",
         ]
         required.extend(
@@ -204,7 +228,7 @@ def main() -> None:
     if bad_identities:
         errors.append(f"non-Lexifina commit identities: {bad_identities[:3]}")
 
-    all_asset_paths = [f"{record['act']['slug']}/{asset['path']}"
+    all_asset_paths = [f"{folder(record['act']['slug']) if (repo / folder(record['act']['slug'])).exists() else record['act']['slug']}/{asset['path']}"
                        for record in records for asset in record.get("assets", [])]
     if all_asset_paths:
         proc = subprocess.run(

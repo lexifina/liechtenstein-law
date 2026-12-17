@@ -21,7 +21,7 @@ def message(record):
     act = record['act']
     lines = [f"{act['title']} (LR {act['lr']}): oldest version available", '',
              'Current consolidated text; earlier versions are not included.', '',
-             'Kind: baseline', 'First-law: none', f"Act-path: {act['slug']}",
+             'Kind: baseline', 'First-law: none', f"Act-path: {engine.folder(act['slug'])}",
              f"In-force: {record['in_force']}",
              'In-force-basis: Lilex current-version start and matching official chronology row',
              f"Text-as-of: {record['as_of']}",
@@ -117,7 +117,7 @@ def main():
         raise ValueError('Input digest mismatch')
     for record in part['acts']:
         engine.validate_record(record)
-        if (repo / record['act']['slug']).exists():
+        if (repo / record['act']['slug']).exists() or (repo / engine.folder(record['act']['slug'])).exists():
             raise ValueError('An appended act already exists')
     engine.message = message
     engine.law_author = lambda record: ('Rechtsdienst der Regierung (Lilex)', 'rdr@gesetze-li.invalid')

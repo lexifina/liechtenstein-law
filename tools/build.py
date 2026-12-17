@@ -602,8 +602,30 @@ def change_kind(prev: dict | None, cur: dict | None) -> str:
     return 'Geändert'
 
 
+FULL_HISTORY = {'lv': '101', 'vrg': '161', 'stghg': '173.10'}
+
+
+def folder(slug: str) -> str:
+    """An act's folder: landesrecht/<first digit>/<slug> for LR 1 to 9, internationales-recht/0.<first digit>/<slug>
+    for LR 0, and internationales-recht/0.110/<LR 0.110.xxx>/<slug> for the EEA Agreement and the Joint Committee
+    decisions published under it. The LR number is in the folder name (lr-822-10-1967006000 is LR 822.10); lv, vrg and
+    stghg are LR 101, 161 and 173.10. Until 2026-12-17 every act folder was at the top of the repository."""
+    if slug in FULL_HISTORY:
+        lr = FULL_HISTORY[slug]
+    else:
+        parts = slug.split('-')
+        if parts[0] != 'lr' or len(parts) < 3:
+            return slug
+        lr = '.'.join(parts[1:-1])
+    if lr.split('.')[:2] == ['0', '110']:
+        return f"internationales-recht/0.110/{'.'.join(lr.split('.')[:3])}/{slug}"
+    if lr.startswith('0.'):
+        return f'internationales-recht/{lr[:3]}/{slug}'
+    return f'landesrecht/{lr[:1]}/{slug}'
+
+
 def write_unit(repo: Path, slug: str, key: str, unit: dict | None):
-    path = repo / slug / file_name(key)
+    path = repo / folder(slug) / file_name(key)
     if unit is None:
         path.unlink(missing_ok=True)
         return
@@ -851,7 +873,7 @@ def write_tables(repo: Path, built: list[dict]):
         for k in sorted(last['units'], key=unit_order):
             u = last['units'][k]
             out.append(f'| {unit_label(u)} | [{file_name(k)}]({file_name(k)}) | {counts.get(k, 0)} | {lastday.get(k, "")} |')
-        (repo / act['slug'] / 'README.md').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
+        (repo / folder(act['slug']) / 'README.md').write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
 
 
 # ---------------------------------------------------------------- main

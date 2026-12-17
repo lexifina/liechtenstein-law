@@ -13,7 +13,7 @@ Teil von [lexifina/global-law](https://github.com/lexifina/global-law), einer Gi
 
 **Was es jetzt enthält:** alle 3'689 Erlasse, die Lilex am 4. November 2026 als geltend aufführt. Die Verfassung (41 Fassungen seit 1921), das Volksrechtegesetz (VRG, 19 Fassungen) und das Staatsgerichtshofgesetz (StGHG, 9 Fassungen) haben jede Fassung, die Lilex veröffentlicht; die übrigen 3'686 haben ihren geltenden Text: 1'236 des Landesrechts und 2'450 Staatsverträge und andere internationale Texte (LR 0), davon 1'368 Kundmachungen von Beschlüssen des Gemeinsamen EWR-Ausschusses. [`data/current-acts.json`](data/current-acts.json) führt diese 3'686 Erlasse mit LR-Nummer, Titel und Quelle an; [`erlasse.csv`](erlasse.csv) führt die Abänderungsgesetze der drei Versionsgeschichten mit ihren Daten an.
 
-Jeder Erlass ist ein Ordner: `lv/` ist die Verfassung (LR 101), dazu `vrg/` und `stghg/`; die übrigen sind nach LR-Nummer und Lilex-ID benannt (`lr-822-10-1967006000/` ist das Arbeitsgesetz, LR 822.10, LGBl. 1967 Nr. 6). Jeder Artikel ist eine Datei (`lv/art-046.md` ist Art. 46 der Verfassung, über den Landtag), jeder Absatz eine Zeile; 1'221 Erlasse, die sich nicht sicher aufteilen lassen, sind eine einzige `text.md`.
+Jeder Erlass ist ein Ordner, in `landesrecht/` (LR 1 bis 9) oder `internationales-recht/` (LR 0) unter der ersten Gruppe seiner LR-Nummer: `landesrecht/1/lv/` ist die Verfassung (LR 101), dazu `landesrecht/1/vrg/` und `landesrecht/1/stghg/`; die übrigen sind nach LR-Nummer und Lilex-ID benannt (`landesrecht/8/lr-822-10-1967006000/` ist das Arbeitsgesetz, LR 822.10, LGBl. 1967 Nr. 6), das EWR-Abkommen und die Beschlüsse des Gemeinsamen EWR-Ausschusses (LR 0.110) stehen in `internationales-recht/0.110/`. Jeder Artikel ist eine Datei (`landesrecht/1/lv/art-046.md` ist Art. 46 der Verfassung, über den Landtag), jeder Absatz eine Zeile; 1'221 Erlasse, die sich nicht sicher aufteilen lassen, sind eine einzige `text.md`.
 
 Der Text ist auf Deutsch, der einzigen Amtssprache Liechtensteins, so wie ihn Lilex veröffentlicht. Eine englische Übersetzung ist nicht Teil dieses Bestands.
 
@@ -21,8 +21,8 @@ Der Text ist auf Deutsch, der einzigen Amtssprache Liechtensteins, so wie ihn Li
 
 | Frage | Befehl |
 | --- | --- |
-| Jede Änderung von Art. 46 der Verfassung | `git log -p --word-diff -- lv/art-046.md` |
-| Welches Gesetz hat jede Zeile von Art. 46 geschrieben? | `git blame lv/art-046.md` |
+| Jede Änderung von Art. 46 der Verfassung | `git log -p --word-diff -- landesrecht/1/lv/art-046.md` |
+| Welches Gesetz hat jede Zeile von Art. 46 geschrieben? | `git blame landesrecht/1/lv/art-046.md` |
 | Jede Fassung der Verfassung, mit dem Tag ihres Inkrafttretens | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lv` |
 | Art. 46 in der am 1. Januar 1980 geltenden Fassung | `python tools/stand_am.py 1980-01-01 lv 46` |
 
