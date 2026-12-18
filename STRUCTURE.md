@@ -21,7 +21,9 @@ first group of the LR number. The Constitution, LR 101, is `landesrecht/1/lv/`; 
     `0.110/0.110.044/` (81 to 99 each).
 - `data/`: tables the tools read (`current-acts.json`: every current-text act with its LR number, folder name, source
   and files; `breadth-input.json` and `inputs/`: the exact inputs of the appends; `fassungen.json`: the versions of
-  the three full histories) and the completeness chart.
+  the three full histories; `paths.json`: each act's folder, by the name its folder had at the top of the repository
+  until 2026-12-17, with the rules for a new act's folder, in the form the shared publisher reads) and the
+  completeness chart.
 - `tools/`: the build, append, check and reading scripts (`stand_am.py` reads an act on a given day).
 - `vulnerabilities/`: possible drafting mistakes found by global-law's detectors, with `EDGE-CASES.md`;
   `visualisations/` holds only a `README.md`.
